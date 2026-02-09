@@ -1,0 +1,5 @@
+Ana
+Joao 
+Carlos
+
+ conta['vencimento'] = datetime.strptime(conta['vencimento'], "%d/%m/%Y")
